@@ -1,0 +1,87 @@
+/* All ProductDetails Styles */
+.product-header {
+    width: 100%;
+    min-height: 50vh;
+    background-color: var(--main-bg-color);
+}
+
+.product-header .wrapper-1 {
+    border: 0.1rem solid var(--main-text-color);
+    border-top: none;
+    position: relative;
+}
+
+
+.product-header .text-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: absolute;
+    top: 65%;
+    width: 100%;
+    padding: 1.5rem;
+    font-size: 1.5rem;
+    color: var(--main-text-color);
+}
+
+.product-header .text-box .title {
+    font-size: 3rem;
+    padding: 1.5rem 0rem;
+}
+
+.product-header .wrapper-2,
+.product-header .wrapper-3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: 0.1rem solid var(--main-text-color);
+    border-top: none;
+    padding: 3.5rem;
+    color: var(--main-text-color);
+    font-size: 1.3rem;
+}
+
+.product-header .wrapper-2 .title,
+.product-header .wrapper-3 .title {
+    font-size: 3rem;
+    margin: 1.5rem 0rem;
+}
+
+.product-header .wrapper-2 ul {
+    list-style-type: none;
+}
+
+.product-header .wrapper-3 ol {
+    display: flex;
+    align-items: right;
+    justify-content: space-around;
+    flex-direction: column;
+    width: 100%;
+}
+
+.product-header .wrapper-3 ol li {
+    margin: 1.2rem 0rem;
+}
+
+.product-header .wrapper-2 li {
+    list-style-type: none;
+    padding: 0.7rem 0rem;
+    text-align: center;
+}
+
+.product-header .suggestions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@media screen and (max-width:990px) {
+    .product-header .text-box{
+        top:55%;
+    }
+    .product-header .text-box .title{
+        font-size: 1.2rem;
+    }
+}

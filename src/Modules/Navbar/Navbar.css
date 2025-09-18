@@ -1,0 +1,12 @@
+nav {
+    background-color: var(--main-bg-color);
+    border-bottom: 0.1rem solid var(--main-text-color);
+}
+
+nav .text {
+    color: var(--main-text-color);
+}
+
+nav a {
+    cursor: pointer;
+}

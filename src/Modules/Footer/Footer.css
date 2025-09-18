@@ -1,0 +1,75 @@
+/* All Footer Styles */
+.footer {
+    background-color: var(--main-bg-color);
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer .img-bg-1,
+.footer .img-bg-2 {
+    position: absolute;
+    overflow: hidden;
+}
+
+.footer .img-bg-1 {
+    left: -200px;
+    top: 0;
+    rotate: 150deg;
+    width: 800px;
+}
+
+.footer .img-bg-2 {
+    right: -300px;
+    top: 0;
+    width: 1000px;
+}
+
+.footer .wrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    flex-direction: column;
+}
+
+.footer .wrapper li {
+    list-style-type: none;
+    font-size: 2.5rem;
+    color: var(--main-text-color);
+    cursor: pointer;
+    margin: 1rem 0rem;
+}
+
+.footer .img_box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer .img_text {
+    width: 30%;
+}
+@media screen and (max-width: 1394px) {
+    .img-bg-1,
+    .img-bg-2 {
+       width: 500px !important;
+    }
+}
+@media screen and (max-width: 850px) {
+    .img-bg-1,
+    .img-bg-2 {
+       width: 400px !important;
+    }
+}
+@media screen and (max-width: 550px) {
+    .img-bg-1,
+    .img-bg-2 {
+       display: none !important;
+    }
+}

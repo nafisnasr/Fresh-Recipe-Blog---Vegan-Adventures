@@ -1,0 +1,34 @@
+/* All Header Styles */
+.header {
+    background-color: var(--main-bg-color);
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.header .wrapper {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    background-image: url("/public/header-bg.png");
+    background-position: center;
+    background-size: cover;
+}
+
+.header .wrapper .title,
+.header .wrapper .text {
+    color: var(--main-bg-color);
+}
+
+.header .wrapper .title{
+    font-size: 5.5rem;
+}
+.header .wrapper .text{
+    width: 40%;
+    margin-top: 1rem;
+}

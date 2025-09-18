@@ -1,0 +1,119 @@
+/* All About Page Styles */
+.about-page {
+    width: 100%;
+    min-height: 80vh;
+    background-color: var(--main-bg-color);
+}
+
+.about-page .about-header {
+    padding: 0;
+    border: 0.1rem solid var(--main-text-color);
+}
+
+.about-page .title-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    margin: 2rem 0rem;
+    color: var(--main-text-color);
+}
+
+.about-page .second-row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 0.1rem solid var(--main-text-color);
+    border-right: 0.1rem solid var(--main-text-color);
+    ;
+    border-left: 0.1rem solid var(--main-text-color);
+    ;
+}
+
+.about-page .text-box,
+.about-page .img-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.about-page .text-box {
+    color: var(--main-text-color);
+}
+
+.about-page .second-row .text-col {
+
+    border-right: .1rem solid var(--main-text-color);
+}
+
+.about-page .text-box h2 {
+    font-size: 2.5rem;
+    margin: 1.5rem 0rem;
+}
+
+.about-page .text-box p {
+    font-size: 1.2rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+.about-page .email-btn {
+    border: .1rem solid var(--main-text-color);
+    background-color: transparent;
+    color: var(--main-text-color);
+    padding: 1rem 2rem;
+    margin: 1rem 0rem;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+.about-page .email-btn:hover {
+    background-color: var(--main-text-color);
+    color: #fff;
+}
+
+.second-row .img-box {
+    position: relative;
+}
+
+
+.about-page .eyes {
+    position: absolute;
+    top: 42%;
+    width: 180px;
+}
+
+.about-page .eye-1 {
+    transform: rotate(30deg);
+    right: 30%;
+}
+
+.about-page .eye-2 {
+    transform: rotate(-30deg);
+    left: 30%;
+}
+
+.about-page .nose,
+.about-page .lips {
+    position: absolute;
+}
+
+.about-page .nose {
+    top: 52%;
+    width: 100px;
+}
+
+.about-page .lips {
+    top: 65%;
+    width: 100px;
+}
+
+@media screen and (max-width:768px) {
+    .about-page .eyes,
+    .about-page .lips,
+    .about-page .nose{
+        visibility: hidden;
+    }
+}
